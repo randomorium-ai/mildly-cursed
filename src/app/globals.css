@@ -1,1 +1,54 @@
 @import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* Certificate background — warm parchment feel */
+.certificate-bg {
+  background: linear-gradient(
+    135deg,
+    #fef3c7 0%,
+    #fefce8 30%,
+    #fef9c3 60%,
+    #fef3c7 100%
+  );
+}
+
+/* Certificate slide-up entrance */
+.certificate-enter {
+  animation: certificate-enter 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes certificate-enter {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Stamp landing animation — bouncy impact */
+.stamp-land {
+  animation: stamp-land 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes stamp-land {
+  from {
+    opacity: 0;
+    transform: scale(1.5) rotate(-30deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(-12deg);
+  }
+}
+
+/* System serif stack for the certificate */
+.font-serif {
+  font-family: "Georgia", "Cambria", "Times New Roman", "Times", serif;
+}
